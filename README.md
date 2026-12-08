@@ -1,4 +1,4 @@
-# PRLEA core methods and comparison algorithms
+# PRLEA
 
 - `enhanced.py` and `placement.py` implement dual-space candidate search, task ordering, processor assignment, and schedule adjustment.
 - `core/` contains the task and energy models, evolutionary operators, policy inference, and autoencoders for task and processor sequences.
@@ -15,7 +15,7 @@ Use Python 3.11 and install the dependencies with `python -m pip install -r requ
 
 ## Running a comparison baseline
 
-The method identifiers are `ails-edts`, `rails-edts`, `lea-edts`, `ibga-edts`, `ils-edts`, and `eheft-edts`. For AILS-EDTS and LEA-EDTS, pass the corresponding trained autoencoder in CPU evaluation mode as `model`. EHEFT-EDTS uses the shared initializer with a population of one. Supply your own job and, where needed, model weights.
+The method identifiers are `ails-edts`, `rails-edts`, `lea-edts`, `ibga-edts`, `ils-edts`, and `eheft-edts`. For AILS-EDTS and LEA-EDTS, pass the corresponding trained autoencoder in CPU evaluation mode as `model`. EHEFT-EDTS uses the shared initializer with a population of one. 
 
 For example, given a `pmoe.domain.Job` named `job`, run RAILS-EDTS with a 30-second wall-clock budget as follows. The budget includes initialization.
 
